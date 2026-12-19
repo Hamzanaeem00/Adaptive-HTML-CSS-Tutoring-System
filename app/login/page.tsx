@@ -44,7 +44,7 @@ function LoginForm() {
           <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white">
             <Code2 size={24} />
           </div>
-          <span className="text-2xl font-extrabold">
+          <span className="text-2xl text-gray-300 font-extrabold">
             Code<span className="text-blue-600">Tutor</span>
           </span>
         </Link>
@@ -65,10 +65,10 @@ function LoginForm() {
             </div>
           )}
 
-          <form onSubmit={handleLogin} className="mt-8 space-y-5">
+          <form onSubmit={handleLogin} className="mt-8 text-gray-700 space-y-5">
 
             <div>
-              <label className="mb-2 block text-sm font-semibold">
+              <label className="mb-2  block text-sm font-semibold">
                 Email address
               </label>
               <input
@@ -82,7 +82,7 @@ function LoginForm() {
             </div>
 
             <div>
-              <label className="mb-2 block text-sm font-semibold">
+              <label className="mb-2 text-gray-800 block text-sm font-semibold">
                 Password
               </label>
               <input
@@ -91,7 +91,7 @@ function LoginForm() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Your password"
-                className="w-full rounded-xl border border-slate-200 px-4 py-3 outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-50"
+                className="w-full rounded-xl text-gray-600 border border-slate-200 px-4 py-3 outline-none focus:border-blue-500 focus:ring-4 focus:ring-blue-50"
               />
             </div>
 

@@ -203,7 +203,7 @@ export default function StudentDashboard() {
             <Code2 size={22} />
           </div>
 
-          <span>
+          <span className="text-gray-300">
             Code<span className="text-blue-600">Tutor</span>
           </span>
         </div>
@@ -225,10 +225,10 @@ export default function StudentDashboard() {
           Learning
         </Link>
 
-        <div className="mt-3 flex items-center gap-3 rounded-xl px-4 py-3 text-sm text-slate-500">
+        {/* <div className="mt-3 flex items-center gap-3 rounded-xl px-4 py-3 text-sm text-slate-500">
           <UserRound size={19} />
           My profile
-        </div>
+        </div> */}
 
         <button
           onClick={handleLogout}
@@ -247,7 +247,7 @@ export default function StudentDashboard() {
           <div>
             <p className="text-sm text-slate-500">Student workspace</p>
 
-            <h1 className="mt-1 text-3xl font-extrabold text-slate-900">
+            <h1 className="mt-1  text-3xl font-extrabold text-slate-900">
               Welcome, {student.name.split(" ")[0]}!
             </h1>
 
@@ -262,7 +262,7 @@ export default function StudentDashboard() {
             </div>
 
             <div>
-              <p className="text-sm font-bold">{student.name}</p>
+              <p className="text-sm font-bold text-gray-600 ">{student.name}</p>
               <p className="text-xs text-slate-500">
                 {student.student_id || "Student"}
               </p>

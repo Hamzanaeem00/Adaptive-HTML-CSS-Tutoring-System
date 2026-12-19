@@ -71,7 +71,7 @@ export default function RegisterPage() {
             Start your personalised HTML and CSS learning journey.
           </p>
 
-          <form onSubmit={handleRegister} className="mt-8 space-y-5">
+          <form onSubmit={handleRegister} className="mt-8  text-gray-700 space-y-5">
 
             <div>
               <label className="mb-2 block text-sm font-semibold">
