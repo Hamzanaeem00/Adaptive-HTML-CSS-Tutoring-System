@@ -116,15 +116,15 @@ def login(
         )
 
     token = create_access_token(user.id, user.role)
-
+   
     response.set_cookie(
-        key="codetutor_session",
-        value=token,
-        httponly=True,
-        secure=False,
-        samesite="lax",
-        max_age=60 * 60 * 24
-    )
+    key="codetutor_session",
+    value=token,
+    httponly=True,
+    secure=True,
+    samesite="none",
+    max_age=60 * 60 * 24
+)
 
     return {"message": "Login successful"}
 
@@ -153,8 +153,8 @@ def logout(response: Response):
     response.delete_cookie(
         key="codetutor_session",
         httponly=True,
-        secure=False,
-        samesite="lax"
+        secure=True,
+        samesite="none"
     )
 
     return {"message": "Logged out successfully"}
