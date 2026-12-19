@@ -8,7 +8,7 @@ from app.routers.auth import router as auth_router
 from app.routers.learning import router as learning_router
 from app.routers.assessment import router as assessment_router
 from app.routers.recommendations import router as recommendations_router
-from app.routers.temporary_seed import router as temporary_seed_router
+# from app.routers.temporary_seed import router as temporary_seed_router
 
 app = FastAPI(
     title="CodeTutor API",
@@ -37,7 +37,7 @@ app.include_router(auth_router)
 app.include_router(learning_router)
 app.include_router(assessment_router)
 app.include_router(recommendations_router)
-app.include_router(temporary_seed_router)
+# app.include_router(temporary_seed_router)
 
 @app.get("/")
 def home():
